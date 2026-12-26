@@ -13,7 +13,7 @@
 🔹 Enhancing my expertise in **FastAPI, Express.js, and Spark**  
 
 💬 Let's connect and collaborate!  
-📧 **Email:** satyakidesarkar2017@gmail.com  
+📧 **Email:** satyaki.desarkar@proton.me
 🔗 **LinkedIn:** [Satyaki De Sarkar](https://www.linkedin.com/in/satyaki-de-sarkar/)  
 
 🚀 Always open to **exciting projects, knowledge-sharing, and new opportunities**!  
